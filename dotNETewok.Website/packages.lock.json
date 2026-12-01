@@ -78,6 +78,12 @@
           "System.Xml.XmlDocument": "4.3.0"
         }
       },
+      "jQuery": {
+        "type": "Direct",
+        "requested": "[3.5.0, )",
+        "resolved": "3.5.0",
+        "contentHash": "BDZEKd+PT3Zpsg44Lxq/iGpYThtb6dEQe4YKSKFCkKIgHwDs4AlKRPv8VsvDjYAn15qw16fiyk0+XEy41UOqig=="
+      },
       "Microsoft.AspNet.SignalR": {
         "type": "Direct",
         "requested": "[2.4.2, )",
@@ -228,11 +234,6 @@
         "dependencies": {
           "NETStandard.Library": "1.6.1"
         }
-      },
-      "jQuery": {
-        "type": "Transitive",
-        "resolved": "1.6.4",
-        "contentHash": "8RzoZQFeFYL/cINRXksLWyl8D5TKctZ/2G8hrlOLLM5OgFNI9h3t3l5tB+BBbsBUxaPUageVe0p9ruU5jrFeow=="
       },
       "librdkafka.redist": {
         "type": "Transitive",
