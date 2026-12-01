@@ -44,13 +44,13 @@
       },
       "Halibut": {
         "type": "Direct",
-        "requested": "[4.4.4, )",
-        "resolved": "4.4.4",
-        "contentHash": "zJLnzHVjJEcCgYIyQcKb+IGE4eHzxnB4PR86GA3Q/dQsTQQHZOXu/Bp+SwuXgzJp6qEXnezvRsjIrLMa/d44Sw==",
+        "requested": "[4.4.7, )",
+        "resolved": "4.4.7",
+        "contentHash": "3djpqxzccZyMskHZ0MM7ElZ0+CO3+pBhRfJrR9Mc2af3ALFVsghkVABGOitHqDdFGlXi0tHuADCJEoi9L0HXcQ==",
         "dependencies": {
-          "Microsoft.CSharp": "4.5.0",
-          "Newtonsoft.Json": "11.0.2",
-          "Newtonsoft.Json.Bson": "1.0.1",
+          "Microsoft.CSharp": "4.7.0",
+          "Newtonsoft.Json": "13.0.1",
+          "Newtonsoft.Json.Bson": "1.0.2",
           "System.Configuration.ConfigurationManager": "4.4.1",
           "System.IO.FileSystem.AccessControl": "4.4.0",
           "System.Reflection.DispatchProxy": "4.4.0"
@@ -1064,8 +1064,8 @@
       },
       "Newtonsoft.Json": {
         "type": "Transitive",
-        "resolved": "12.0.2",
-        "contentHash": "rTK0s2EKlfHsQsH6Yx2smvcTCeyoDNgCW7FEYyV01drPlh2T243PR2DiDXqtC5N4GDm4Ma/lkxfW5a/4793vbA=="
+        "resolved": "13.0.1",
+        "contentHash": "ppPFpBcvxdsfUonNcvITKqLl3bqxWbDCZIzDWHzjpdAHRFfZe0Dw9HmA0+za13IdyrgJwpkDTDA9fHaxOrt20A=="
       },
       "Newtonsoft.Json.Bson": {
         "type": "Transitive",
