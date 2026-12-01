@@ -88,6 +88,15 @@
           "Microsoft.AspNet.SignalR.SystemWeb": "2.4.2"
         }
       },
+      "Microsoft.Owin": {
+        "type": "Direct",
+        "requested": "[4.2.2, )",
+        "resolved": "4.2.2",
+        "contentHash": "jt410l/8dvCIguRdU7dupYdm4kGLepVdD8EOTKU4nYZcLRrn6kQYqI6pbJOTJp7Vlm/T2WUF5bzyKK2z29xtjg==",
+        "dependencies": {
+          "Owin": "1.0.0"
+        }
+      },
       "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
         "type": "Direct",
         "requested": "[5.0.2, )",
@@ -875,14 +884,6 @@
         "type": "Transitive",
         "resolved": "1.1.3",
         "contentHash": "3Wrmi0kJDzClwAC+iBdUBpEKmEle8FQNsCs77fkiOIw/9oYA07bL1EZNX0kQ2OMN3xpwvl0vAtOCYY3ndDNlhQ=="
-      },
-      "Microsoft.Owin": {
-        "type": "Transitive",
-        "resolved": "2.1.0",
-        "contentHash": "lk0kK64mlmcmtWX8YOYkZsnZKDoGEzMZhe8e1bcP+FFcgD4f2QfKwvu5Z8Bh8WS0VO7Rgk+DJ0hwW0k+S/UGMg==",
-        "dependencies": {
-          "Owin": "1.0.0"
-        }
       },
       "Microsoft.Owin.Host.SystemWeb": {
         "type": "Transitive",
